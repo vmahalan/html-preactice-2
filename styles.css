@@ -1,0 +1,77 @@
+body {
+  background: #f0f0f0;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.bank-card {
+  background: #fff;
+  padding: 24px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #ccc;
+  width: 300px;
+  text-align: center;
+}
+
+.balance-section {
+  background: #e0ecff;
+  padding: 16px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.balance-label {
+  color: #666;
+  font-size: 16px;
+}
+
+.balance-amount {
+  font-size: 28px;
+  color: #222;
+  margin-top: 10px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn {
+  flex: 1;
+  padding: 10px 0;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.deposit {
+  background: #2975f7;
+  color: white;
+}
+
+.withdraw {
+  background: white;
+  color: #2975f7;
+  border: 1.5px solid #2975f7;
+}
+
+/* Responsive: Stack buttons on narrow screens */
+@media (max-width: 400px) {
+  .bank-card {
+    width: 96vw;
+    padding: 10px;
+  }
+  .actions {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
